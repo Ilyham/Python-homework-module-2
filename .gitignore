@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Spark
+.spark-ivy/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Local data
+data/
+
+# Secrets
+.env
+.env.*
+
+# Windows metadata
+*:Zone.Identifier
+
+# Duplicate notebook
+i_i_maryufin.ipynb
